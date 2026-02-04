@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+/dist
+
+# Environment
+backend/.env
+
+# If you want to keep scripts in the repo, remove or comment the next line
+# scripts/
+
+# OS
+.DS_Store
+Thumbs.db
